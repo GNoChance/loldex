@@ -1,0 +1,24 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Arial', sans-serif;
+  background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+  color: #fff;
+  min-height: 100vh;
+}
+
+.app {
+  width: 100%;
+  min-height: 100vh;
+}
+
+:root {
+  --primary-blue: #0a7ea4;
+  --primary-yellow: #f0e6d2;
+  --dark-bg: #0a1428;
+  --card-bg: #1a2a45;
+}

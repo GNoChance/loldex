@@ -1,0 +1,60 @@
+.champion-card {
+  cursor: pointer;
+  border-radius: 12px;
+  overflow: hidden;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  background: #1a2a45;
+  border: 2px solid transparent;
+}
+
+.champion-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 10px 30px rgba(10, 126, 164, 0.4);
+  border-color: #0a7ea4;
+}
+
+.card-image {
+  position: relative;
+  overflow: hidden;
+  height: 300px;
+}
+
+.card-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  object-position: center;
+  background: #0a1428;
+  transition: transform 0.3s ease;
+}
+
+.champion-card:hover .card-image img {
+  transform: scale(1.1);
+}
+
+.card-overlay {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background: linear-gradient(to top, rgba(0, 0, 0, 0.9), transparent);
+  padding: 20px;
+  transform: translateY(100%);
+  transition: transform 0.3s ease;
+}
+
+.champion-card:hover .card-overlay {
+  transform: translateY(0);
+}
+
+.card-title {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: #f0e6d2;
+  margin-bottom: 10px;
+}
+
+.card-tags {
+  font-size: 0.9rem;
+  color: #b8b8c4;
+}
